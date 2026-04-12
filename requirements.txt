@@ -1,0 +1,27 @@
+# VLXD Data Extraction Tool - Dependencies
+# Excel processing
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# PDF processing
+pdfplumber>=0.10.0
+
+# Word document processing
+python-docx>=1.1.0
+
+# Data processing
+pandas>=2.0.0
+numpy<2
+
+# CLI & progress
+tqdm>=4.65.0
+
+# Gemini Vision API (free tier) - ĐỌC PDF scan tốt nhất
+# Tạo API key miễn phí: https://aistudio.google.com/apikey
+google-genai>=1.0.0
+
+# OCR fallback cho PDF scan (cần cài Tesseract OCR riêng)
+pytesseract>=0.3.10
+pypdfium2>=4.0.0
+
+# Logging (built-in, no install needed)

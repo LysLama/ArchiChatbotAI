@@ -1,0 +1,6 @@
+AUTH_TOKEN=52373270adae44e098e98dca4bac1d46235b1cf5f54d419f9d06c87f997fa0c3
+EMBEDDING_MODEL=@cf/baai/bge-m3
+LLM_MODEL=@cf/meta/llama-3.1-8b-instruct-fast
+DEFAULT_TOP_K=5
+MAX_TOP_K=12
+VECTOR_INDEX_NAME=rag-vlxd-index

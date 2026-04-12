@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAG VLXD MVP Chatbot</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>RAG VLXD MVP</h1>
+      <div class="endpoint-box">
+        <label for="apiBaseUrl">API Base URL</label>
+        <input id="apiBaseUrl" type="text" value="https://rag-vlxd-api.thanhlam211204.workers.dev" />
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel chat-panel">
+        <h2>Chatbot UI (User ↔ Assistant)</h2>
+        <div id="chatMessages" class="chat-messages"></div>
+        <form id="chatForm" class="chat-form">
+          <textarea
+            id="questionInput"
+            rows="3"
+            placeholder="Nhập câu hỏi về vật liệu xây dựng..."
+            required
+          ></textarea>
+          <div class="chat-actions">
+            <label for="topKInput">topK</label>
+            <input id="topKInput" type="number" min="1" max="20" value="5" />
+            <button id="sendBtn" type="submit">Gửi</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel trace-panel">
+        <h2>Pipeline Visualization</h2>
+        <div class="trace-grid">
+          <article class="trace-card" id="stage-input">
+            <h3>1) Input → Text</h3>
+            <pre class="trace-content">Chưa có dữ liệu.</pre>
+          </article>
+          <article class="trace-card" id="stage-direct-llm">
+            <h3>2) Text → LLM (Direct Path)</h3>
+            <pre class="trace-content">Chưa có dữ liệu.</pre>
+          </article>
+          <article class="trace-card" id="stage-encoder">
+            <h3>3) Text → Encoder</h3>
+            <pre class="trace-content">Chưa có dữ liệu.</pre>
+          </article>
+          <article class="trace-card" id="stage-vector">
+            <h3>4) Encoder → Vector Database</h3>
+            <pre class="trace-content">Chưa có dữ liệu.</pre>
+          </article>
+          <article class="trace-card" id="stage-context">
+            <h3>5) Retrieved Docs → Context</h3>
+            <pre class="trace-content">Chưa có dữ liệu.</pre>
+          </article>
+          <article class="trace-card" id="stage-final-llm">
+            <h3>6) Context + Question → Final LLM</h3>
+            <pre class="trace-content">Chưa có dữ liệu.</pre>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

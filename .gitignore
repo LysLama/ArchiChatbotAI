@@ -1,0 +1,75 @@
+# ---- Secrets & local env ----
+.env
+.env.*
+!.env.example
+!.dev.vars.example
+**/.env
+**/.env.*
+**/.dev.vars
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+
+# ---- Node / frontend ----
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.next/
+.nuxt/
+.cache/
+
+# ---- Build / temp artifacts ----
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# ---- Project-specific large/generated files ----
+output/
+.gemini_cache/
+debug_*.png
+*.rar
+
+# ---- Optional: ignore runtime caches ----
+*.sqlite3
+*.db

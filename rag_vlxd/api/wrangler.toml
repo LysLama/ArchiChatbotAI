@@ -1,0 +1,17 @@
+name = "rag-vlxd-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+EMBEDDING_MODEL = "@cf/baai/bge-m3"
+LLM_MODEL = "@cf/meta/llama-3.1-8b-instruct-fast"
+DEFAULT_TOP_K = "5"
+MAX_TOP_K = "12"
+VECTOR_INDEX_NAME = "rag-vlxd-index"
+
+[ai]
+binding = "AI"
+
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "rag-vlxd-index"

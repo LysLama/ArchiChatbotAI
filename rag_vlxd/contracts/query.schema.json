@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rag-vlxd.local/query.schema.json",
+  "title": "RagQueryRequest",
+  "type": "object",
+  "required": [
+    "question"
+  ],
+  "properties": {
+    "question": {
+      "type": "string",
+      "minLength": 2
+    },
+    "topK": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 5
+    },
+    "filters": {
+      "type": "object",
+      "properties": {
+        "danh_muc": { "type": "string" },
+        "ten_vat_lieu": { "type": "string" },
+        "nhom_vat_lieu": { "type": "string" },
+        "nha_cung_cap": { "type": "string" },
+        "xuat_xu": { "type": "string" },
+        "loai_file": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "sortBy": {
+      "type": "string",
+      "enum": ["relevance", "price_asc", "price_desc"],
+      "default": "relevance"
+    },
+    "priceField": {
+      "type": "string",
+      "enum": ["gia_chua_vat", "gia_co_vat"],
+      "default": "gia_co_vat"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rag-vlxd.local/chunk.schema.json",
+  "title": "RagChunk",
+  "type": "object",
+  "required": [
+    "id",
+    "text",
+    "metadata"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 8
+    },
+    "text": {
+      "type": "string",
+      "minLength": 10
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "ten_vat_lieu",
+        "nhom_vat_lieu",
+        "nha_cung_cap",
+        "source_file",
+        "loai_file"
+      ],
+      "properties": {
+        "ma_danh_muc": { "type": "string" },
+        "danh_muc": { "type": "string" },
+        "stt": { "type": ["integer", "null"] },
+        "nhom_vat_lieu": { "type": "string" },
+        "ten_vat_lieu": { "type": "string" },
+        "don_vi": { "type": "string" },
+        "tieu_chuan_ky_thuat": { "type": "string" },
+        "quy_cach": { "type": "string" },
+        "nha_san_xuat": { "type": "string" },
+        "xuat_xu": { "type": "string" },
+        "nha_cung_cap": { "type": "string" },
+        "dieu_kien_thuong_mai": { "type": "string" },
+        "van_chuyen": { "type": "string" },
+        "gia_chua_vat": { "type": ["number", "null"] },
+        "gia_co_vat": { "type": ["number", "null"] },
+        "ghi_chu": { "type": "string" },
+        "source_file": { "type": "string" },
+        "loai_file": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}
