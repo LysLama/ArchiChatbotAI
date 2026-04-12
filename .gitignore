@@ -48,6 +48,7 @@ dist/
 *.swp
 *.swo
 *.orig
+~$*
 
 # ---- Logs ----
 *.log
@@ -59,6 +60,7 @@ pnpm-debug.log*
 # ---- OS / editor ----
 .DS_Store
 Thumbs.db
+Desktop.ini
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
@@ -69,6 +71,7 @@ output/
 .gemini_cache/
 debug_*.png
 *.rar
+**/.wrangler/
 
 # ---- Optional: ignore runtime caches ----
 *.sqlite3
