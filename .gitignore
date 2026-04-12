@@ -76,3 +76,9 @@ debug_*.png
 # ---- Optional: ignore runtime caches ----
 *.sqlite3
 *.db
+
+# Keep thesis docs local only
+NOI_DUNG_LUAN_VAN_DE_XUAT.md
+NOI_DUNG_LUAN_VAN_DE_XUAT_EN.md
+PHAN_TICH_CHI_TIET_DU_AN.md
+REPORT_SUMMARIZE_QUY_TRINH_VLXD.md
